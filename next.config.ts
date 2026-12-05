@@ -1,9 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  // linkedom parses students' HTML on the server to check exercises.
+  serverExternalPackages: ["linkedom"],
   turbopack: {
     rules: {
       "*.css": {

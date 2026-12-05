@@ -1,0 +1,3264 @@
+{
+  "format": "course-v1",
+  "title": "Web Development",
+  "title_tr": "تطوير الويب",
+  "description": "HTML first, then CSS and JavaScript. QCM and coding exercises for every session.",
+  "color": "teal",
+  "icon": "🌐",
+  "units": [
+    {
+      "title": "Session 1 · How the web works & your first HTML page",
+      "title_tr": "كيف يعمل الويب وصفحتك الأولى بـ HTML",
+      "published": true,
+      "activities": [
+        {
+          "kind": "quiz",
+          "title": "How the web works",
+          "title_tr": "كيف يعمل الويب",
+          "data": {
+            "questions": [
+              {
+                "id": "front-end",
+                "kind": "single",
+                "prompt": {
+                  "text": "What is the front-end of a website?",
+                  "tr": "ما هو الـ front-end لموقع؟"
+                },
+                "options": [
+                  "What the user sees and touches: text, colours, buttons, images",
+                  "The database that saves the accounts",
+                  "The computer that keeps the website's files",
+                  "The cable that brings the internet"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "Front-end = the dining room: everything the customer sees and touches.",
+                  "tr": "الـ front-end = قاعة المطعم: كل ما يراه الزبون ويلمسه."
+                }
+              },
+              {
+                "id": "back-end-multi",
+                "kind": "multiple",
+                "prompt": {
+                  "text": "Which of these are back-end? (choose all correct answers)",
+                  "tr": "أيّ من هذه back-end؟ (اختر كل الإجابات الصحيحة)"
+                },
+                "options": [
+                  "Saving passwords",
+                  "The database",
+                  "The colour of a button",
+                  "The text of a title"
+                ],
+                "answer": [
+                  0,
+                  1
+                ],
+                "explain": {
+                  "text": "Back-end works behind: accounts, passwords, orders, the database. Colours and text are front-end.",
+                  "tr": "الـ back-end يعمل في الخلف: الحسابات، كلمات السر، الطلبات، قاعدة البيانات. الألوان والنصوص front-end."
+                }
+              },
+              {
+                "id": "restaurant",
+                "kind": "single",
+                "prompt": {
+                  "text": "If a website is a restaurant, the back-end is…",
+                  "tr": "إذا كان الموقع مطعمًا، فالـ back-end هو…"
+                },
+                "options": [
+                  "The kitchen",
+                  "The dining room",
+                  "The menu card on the table",
+                  "The customer"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "Back-end = the kitchen: it works behind, the customer does not see it.",
+                  "tr": "الـ back-end = المطبخ: يعمل في الخلف ولا يراه الزبون."
+                }
+              },
+              {
+                "id": "who-asks",
+                "kind": "single",
+                "prompt": {
+                  "text": "The browser asks for a page. Who answers?",
+                  "tr": "المتصفح يطلب صفحة. من يجيب؟"
+                },
+                "options": [
+                  "The web server",
+                  "Another browser",
+                  "VS Code",
+                  "The HTML file"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "The browser (client) sends a request, the web server sends a response with the files.",
+                  "tr": "المتصفح (العميل) يرسل طلبًا، والخادم يرسل الرد مع الملفات."
+                }
+              },
+              {
+                "id": "server-def",
+                "kind": "single",
+                "prompt": {
+                  "text": "A web server is…",
+                  "tr": "خادم الويب هو…"
+                },
+                "options": [
+                  "A computer, always on, that keeps the website's files",
+                  "A browser like Chrome or Firefox",
+                  "A code editor",
+                  "A programming language"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "A server is a computer that is always on and keeps the files of the website.",
+                  "tr": "الخادم حاسوب يعمل دائمًا ويحفظ ملفات الموقع."
+                }
+              },
+              {
+                "id": "browsers",
+                "kind": "multiple",
+                "prompt": {
+                  "text": "Which ones are browsers? (choose all correct answers)",
+                  "tr": "أيّها متصفحات؟ (اختر كل الإجابات الصحيحة)"
+                },
+                "options": [
+                  "Chrome",
+                  "Firefox",
+                  "VS Code",
+                  "Edge"
+                ],
+                "answer": [
+                  0,
+                  1,
+                  3
+                ],
+                "explain": {
+                  "text": "Chrome, Firefox, Safari and Edge are browsers. VS Code is a code editor.",
+                  "tr": "Chrome وFirefox وSafari وEdge متصفحات. VS Code محرر أكواد."
+                }
+              },
+              {
+                "id": "dns",
+                "kind": "single",
+                "prompt": {
+                  "text": "What does the DNS do?",
+                  "tr": "ماذا يفعل الـ DNS؟"
+                },
+                "options": [
+                  "It finds the server from the name of the site, like a phone book",
+                  "It draws the page on the screen",
+                  "It writes the HTML code",
+                  "It saves the passwords"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "DNS = the internet's phone book: it finds the server for an address.",
+                  "tr": "الـ DNS = دليل هاتف الإنترنت: يجد الخادم الخاص بالعنوان."
+                }
+              },
+              {
+                "id": "journey",
+                "kind": "single",
+                "prompt": {
+                  "text": "You type an address and press Enter. What is the right order?",
+                  "tr": "تكتب عنوانًا وتضغط Enter. ما هو الترتيب الصحيح؟"
+                },
+                "options": [
+                  "DNS finds the server → the browser sends a request → the files come back → the browser draws the page",
+                  "The browser draws the page → DNS finds the server → the files come back",
+                  "The files come back → DNS finds the server → the browser sends a request",
+                  "The browser sends a request → the browser draws the page → DNS finds the server"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "Address → DNS → request → files (HTML, CSS, JS, images) → the page. All in less than one second.",
+                  "tr": "العنوان ← DNS ← الطلب ← الملفات ← الصفحة. كل هذا في أقل من ثانية."
+                }
+              },
+              {
+                "id": "url-domain",
+                "kind": "single",
+                "prompt": {
+                  "text": "In this URL, what is the domain?",
+                  "tr": "في هذا الرابط، ما هو اسم النطاق (domain)؟"
+                },
+                "code": "https://www.ouedkniss.com/annonces/telephones",
+                "options": [
+                  "ouedkniss.com",
+                  "https://",
+                  "/annonces/telephones",
+                  "telephones"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "The domain is the name of the website. It ends with .com, .dz, .org…",
+                  "tr": "النطاق هو اسم الموقع. ينتهي بـ ‎.com أو ‎.dz أو ‎.org…"
+                }
+              },
+              {
+                "id": "url-path",
+                "kind": "single",
+                "prompt": {
+                  "text": "In this URL, what is the path?",
+                  "tr": "في هذا الرابط، ما هو المسار (path)؟"
+                },
+                "code": "https://www.ouedkniss.com/annonces/telephones",
+                "options": [
+                  "/annonces/telephones",
+                  "ouedkniss.com",
+                  "https://",
+                  "www"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "The path says which page inside the website.",
+                  "tr": "المسار يحدد أي صفحة داخل الموقع."
+                }
+              },
+              {
+                "id": "https-s",
+                "kind": "single",
+                "prompt": {
+                  "text": "In https://, what does the s mean?",
+                  "tr": "في https://‎، ماذا يعني حرف s؟"
+                },
+                "options": [
+                  "secure",
+                  "server",
+                  "site",
+                  "simple"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "s = secure: the connection is protected.",
+                  "tr": "s = secure: الاتصال محمي."
+                }
+              },
+              {
+                "id": "three-languages",
+                "kind": "multiple",
+                "prompt": {
+                  "text": "Which are the 3 languages of the browser? (choose all correct answers)",
+                  "tr": "ما هي لغات المتصفح الثلاث؟ (اختر كل الإجابات الصحيحة)"
+                },
+                "options": [
+                  "HTML",
+                  "CSS",
+                  "JavaScript",
+                  "PHP"
+                ],
+                "answer": [
+                  0,
+                  1,
+                  2
+                ],
+                "explain": {
+                  "text": "HTML, CSS and JavaScript run in the browser. PHP runs on the server (back-end).",
+                  "tr": "HTML وCSS وJavaScript تعمل في المتصفح. PHP تعمل في الخادم (back-end)."
+                }
+              },
+              {
+                "id": "html-is",
+                "kind": "single",
+                "prompt": {
+                  "text": "HTML is…",
+                  "tr": "HTML هي…"
+                },
+                "options": [
+                  "The skeleton: the content, titles, text, images",
+                  "The clothes: colours and fonts",
+                  "The brain: what happens when you click",
+                  "The kitchen: the database"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "HTML = the skeleton (the content).",
+                  "tr": "HTML = الهيكل العظمي (المحتوى)."
+                }
+              },
+              {
+                "id": "css-is",
+                "kind": "single",
+                "prompt": {
+                  "text": "CSS is…",
+                  "tr": "CSS هي…"
+                },
+                "options": [
+                  "The clothes: colours, fonts, sizes, layout",
+                  "The skeleton: the content",
+                  "The brain: the actions",
+                  "The address of the page"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "CSS = the clothes (the style).",
+                  "tr": "CSS = الملابس (الشكل)."
+                }
+              },
+              {
+                "id": "js-is",
+                "kind": "single",
+                "prompt": {
+                  "text": "The \"Order now\" button becomes \"Order sent!\" when you click. Which language does that?",
+                  "tr": "الزر \"Order now\" يصبح \"Order sent!\" عند النقر. أي لغة تفعل ذلك؟"
+                },
+                "options": [
+                  "JavaScript",
+                  "HTML",
+                  "CSS",
+                  "DNS"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "JavaScript = the brain: what happens when you click.",
+                  "tr": "JavaScript = الدماغ: ما يحدث عند النقر."
+                }
+              },
+              {
+                "id": "life-cycle",
+                "kind": "single",
+                "prompt": {
+                  "text": "What is the order of the life cycle of a website?",
+                  "tr": "ما هو ترتيب دورة حياة الموقع؟"
+                },
+                "options": [
+                  "Plan → Design → Develop → Test → Deploy → Maintain",
+                  "Design → Plan → Test → Develop → Maintain → Deploy",
+                  "Develop → Plan → Design → Deploy → Test → Maintain",
+                  "Plan → Develop → Deploy → Design → Test → Maintain"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "Plan, Design, Develop, Test, Deploy, Maintain… and it starts again.",
+                  "tr": "التخطيط، التصميم، البرمجة، الاختبار، النشر، الصيانة… ثم يبدأ من جديد."
+                }
+              },
+              {
+                "id": "deploy",
+                "kind": "single",
+                "prompt": {
+                  "text": "Putting the website online is called…",
+                  "tr": "وضع الموقع على الإنترنت يسمى…"
+                },
+                "options": [
+                  "Deploy",
+                  "Design",
+                  "Develop",
+                  "Plan"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "Deploy = put it online (for example sweetrhumel.dz).",
+                  "tr": "Deploy = نشر الموقع على الإنترنت."
+                }
+              },
+              {
+                "id": "test-step",
+                "kind": "single",
+                "prompt": {
+                  "text": "\"Open it on 3 phones. The menu is too small, fix it.\" Which step is this?",
+                  "tr": "\"افتحه على 3 هواتف. القائمة صغيرة جدًا، أصلحها.\" ما هذه المرحلة؟"
+                },
+                "options": [
+                  "Test",
+                  "Plan",
+                  "Deploy",
+                  "Design"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "Test = try it on computer and phone, find the bugs.",
+                  "tr": "Test = جربه على الحاسوب والهاتف وابحث عن الأخطاء."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "kind": "quiz",
+          "title": "HTML: tags, page structure and text",
+          "title_tr": "HTML: الوسوم، هيكل الصفحة والنصوص",
+          "data": {
+            "questions": [
+              {
+                "id": "closing-tag",
+                "kind": "single",
+                "prompt": {
+                  "text": "In this code, what is </p>?",
+                  "tr": "في هذا الكود، ما هو ‎</p>‎؟"
+                },
+                "code": "<p>Hello world</p>",
+                "options": [
+                  "The closing tag",
+                  "The opening tag",
+                  "The content",
+                  "An attribute"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "The closing tag has a / in it.",
+                  "tr": "وسم الإغلاق فيه /."
+                }
+              },
+              {
+                "id": "element",
+                "kind": "single",
+                "prompt": {
+                  "text": "Tag + content = …",
+                  "tr": "وسم + محتوى = …"
+                },
+                "options": [
+                  "An element",
+                  "An attribute",
+                  "A browser",
+                  "A server"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "Tag + content = an element.",
+                  "tr": "وسم + محتوى = عنصر (element)."
+                }
+              },
+              {
+                "id": "no-closing",
+                "kind": "multiple",
+                "prompt": {
+                  "text": "Which tags have NO closing tag? (choose all correct answers)",
+                  "tr": "أي الوسوم ليس لها وسم إغلاق؟ (اختر كل الإجابات الصحيحة)"
+                },
+                "options": [
+                  "<br>",
+                  "<img>",
+                  "<p>",
+                  "<h1>"
+                ],
+                "answer": [
+                  0,
+                  1
+                ],
+                "explain": {
+                  "text": "<br> and <img> have no closing tag.",
+                  "tr": "‎<br>‎ و‎<img>‎ ليس لهما وسم إغلاق."
+                }
+              },
+              {
+                "id": "doctype",
+                "kind": "single",
+                "prompt": {
+                  "text": "What is the first line of every HTML page?",
+                  "tr": "ما هو أول سطر في كل صفحة HTML؟"
+                },
+                "options": [
+                  "<!DOCTYPE html>",
+                  "<html>",
+                  "<head>",
+                  "<title>"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<!DOCTYPE html> says: this is an HTML page.",
+                  "tr": "‎<!DOCTYPE html>‎ تقول: هذه صفحة HTML."
+                }
+              },
+              {
+                "id": "visible",
+                "kind": "single",
+                "prompt": {
+                  "text": "Where does the visible content of the page go?",
+                  "tr": "أين يوضع المحتوى المرئي للصفحة؟"
+                },
+                "options": [
+                  "<body>",
+                  "<head>",
+                  "<title>",
+                  "<meta>"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<body> = everything we see. <head> = hidden information for the browser.",
+                  "tr": "‎<body>‎ = كل ما نراه. ‎<head>‎ = معلومات مخفية للمتصفح."
+                }
+              },
+              {
+                "id": "title-tag",
+                "kind": "single",
+                "prompt": {
+                  "text": "What does <title> change?",
+                  "tr": "ماذا يغيّر ‎<title>‎؟"
+                },
+                "options": [
+                  "The text in the tab of the browser",
+                  "The biggest title on the page",
+                  "The name of the file",
+                  "The address of the site"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<title> is in the head: it is the name of the tab.",
+                  "tr": "‎<title>‎ في الـ head: هو اسم التبويب."
+                }
+              },
+              {
+                "id": "vscode-shortcut",
+                "kind": "single",
+                "prompt": {
+                  "text": "In VS Code, how do you write the page skeleton fast?",
+                  "tr": "في VS Code، كيف تكتب هيكل الصفحة بسرعة؟"
+                },
+                "options": [
+                  "Type ! then press Enter",
+                  "Press F5",
+                  "Press Ctrl + S",
+                  "Type html then press Space"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "! + Enter writes the skeleton for you.",
+                  "tr": "! + Enter يكتب لك الهيكل."
+                }
+              },
+              {
+                "id": "refresh",
+                "kind": "single",
+                "prompt": {
+                  "text": "You changed your file. What do you do to see the change in Chrome?",
+                  "tr": "غيّرت ملفك. ماذا تفعل لترى التغيير في Chrome؟"
+                },
+                "options": [
+                  "Save, then refresh (F5)",
+                  "Close VS Code",
+                  "Rename the file",
+                  "Nothing, it changes alone"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "Save (Ctrl + S), then refresh the page (F5).",
+                  "tr": "احفظ (Ctrl + S) ثم حدّث الصفحة (F5)."
+                }
+              },
+              {
+                "id": "one-h1",
+                "kind": "single",
+                "prompt": {
+                  "text": "How many <h1> in one page?",
+                  "tr": "كم ‎<h1>‎ في صفحة واحدة؟"
+                },
+                "options": [
+                  "Only one: the main title",
+                  "As many as you want",
+                  "Exactly 6",
+                  "None"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "Only one <h1> per page: the main title.",
+                  "tr": "‎<h1>‎ واحد فقط في كل صفحة: العنوان الرئيسي."
+                }
+              },
+              {
+                "id": "smallest-heading",
+                "kind": "single",
+                "prompt": {
+                  "text": "Which is the smallest heading?",
+                  "tr": "ما هو أصغر عنوان؟"
+                },
+                "options": [
+                  "<h6>",
+                  "<h1>",
+                  "<h3>",
+                  "<p>"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "From <h1> (biggest) down to <h6> (smallest).",
+                  "tr": "من ‎<h1>‎ (الأكبر) إلى ‎<h6>‎ (الأصغر)."
+                }
+              },
+              {
+                "id": "strong",
+                "kind": "single",
+                "prompt": {
+                  "text": "Which tag shows an important word in bold?",
+                  "tr": "أي وسم يُظهر كلمة مهمة بخط عريض؟"
+                },
+                "options": [
+                  "<strong>",
+                  "<em>",
+                  "<bold>",
+                  "<hr>"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<strong> = important, bold. <em> = italic.",
+                  "tr": "‎<strong>‎ = مهم، عريض. ‎<em>‎ = مائل."
+                }
+              },
+              {
+                "id": "em",
+                "kind": "single",
+                "prompt": {
+                  "text": "<em>nice</em> shows the word…",
+                  "tr": "‎<em>nice</em>‎ يُظهر الكلمة…"
+                },
+                "options": [
+                  "in italic",
+                  "in bold",
+                  "bigger",
+                  "in red"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<em> = italic.",
+                  "tr": "‎<em>‎ = مائل."
+                }
+              },
+              {
+                "id": "br",
+                "kind": "single",
+                "prompt": {
+                  "text": "Which tag goes to a new line inside the same paragraph?",
+                  "tr": "أي وسم ينتقل إلى سطر جديد داخل نفس الفقرة؟"
+                },
+                "options": [
+                  "<br>",
+                  "<hr>",
+                  "<p>",
+                  "<li>"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<br> = new line. <hr> = a line across the page.",
+                  "tr": "‎<br>‎ = سطر جديد. ‎<hr>‎ = خط عبر الصفحة."
+                }
+              },
+              {
+                "id": "ol-recipe",
+                "kind": "single",
+                "prompt": {
+                  "text": "The steps of a recipe: which list?",
+                  "tr": "خطوات وصفة طبخ: أي قائمة؟"
+                },
+                "options": [
+                  "<ol>",
+                  "<ul>",
+                  "<li>",
+                  "<list>"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<ol> = numbers, when the order matters. <ul> = bullets, order doesn't matter.",
+                  "tr": "‎<ol>‎ = أرقام، عندما يهم الترتيب. ‎<ul>‎ = نقاط، الترتيب لا يهم."
+                }
+              },
+              {
+                "id": "li",
+                "kind": "single",
+                "prompt": {
+                  "text": "Each item of a list is inside…",
+                  "tr": "كل عنصر في القائمة يكون داخل…"
+                },
+                "options": [
+                  "<li>",
+                  "<ul>",
+                  "<item>",
+                  "<p>"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<li> = list item, inside <ul> or <ol>.",
+                  "tr": "‎<li>‎ = عنصر قائمة، داخل ‎<ul>‎ أو ‎<ol>‎."
+                }
+              },
+              {
+                "id": "nesting",
+                "kind": "single",
+                "prompt": {
+                  "text": "Which code is correct?",
+                  "tr": "أي كود صحيح؟"
+                },
+                "options": [
+                  "<li><strong>Tea</strong></li>",
+                  "<li><strong>Tea</li></strong>",
+                  "<strong><li>Tea</strong></li>",
+                  "<li><strong>Tea</li>"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "Boxes inside boxes: last opened, first closed.",
+                  "tr": "علب داخل علب: آخر ما يُفتح هو أول ما يُغلق."
+                }
+              },
+              {
+                "id": "comment",
+                "kind": "single",
+                "prompt": {
+                  "text": "How do you write a comment (not shown on the page)?",
+                  "tr": "كيف تكتب تعليقًا (لا يظهر في الصفحة)؟"
+                },
+                "options": [
+                  "<!-- a note -->",
+                  "// a note",
+                  "<comment>a note</comment>",
+                  "# a note"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<!-- … --> is a comment in HTML.",
+                  "tr": "‎<!-- … -->‎ تعليق في HTML."
+                }
+              },
+              {
+                "id": "bug-h1",
+                "kind": "single",
+                "prompt": {
+                  "text": "What is the mistake?",
+                  "tr": "ما هو الخطأ؟"
+                },
+                "code": "<h1>Welcome</h2>",
+                "options": [
+                  "It must close with </h1>",
+                  "<h1> needs an attribute",
+                  "There is no mistake",
+                  "Welcome must be in <p>"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "Open <h1>, close </h1>.",
+                  "tr": "نفتح ‎<h1>‎ ونغلق ‎</h1>‎."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "kind": "quiz",
+          "title": "Links, images and the big boxes",
+          "title_tr": "الروابط، الصور والمناطق الكبرى",
+          "data": {
+            "questions": [
+              {
+                "id": "href",
+                "kind": "single",
+                "prompt": {
+                  "text": "Which attribute of <a> says where the link goes?",
+                  "tr": "أي خاصية في ‎<a>‎ تحدد وجهة الرابط؟"
+                },
+                "options": [
+                  "href",
+                  "src",
+                  "alt",
+                  "link"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "href = where it goes.",
+                  "tr": "href = إلى أين يذهب."
+                }
+              },
+              {
+                "id": "blank",
+                "kind": "single",
+                "prompt": {
+                  "text": "Which link opens YouTube in a new tab?",
+                  "tr": "أي رابط يفتح YouTube في تبويب جديد؟"
+                },
+                "options": [
+                  "<a href=\"https://youtube.com\" target=\"_blank\">YouTube</a>",
+                  "<a src=\"https://youtube.com\" target=\"_blank\">YouTube</a>",
+                  "<a href=\"https://youtube.com\" target=\"new\">YouTube</a>",
+                  "<link href=\"https://youtube.com\">YouTube</link>"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "target=\"_blank\" opens a new tab.",
+                  "tr": "target=\"_blank\" يفتح تبويبًا جديدًا."
+                }
+              },
+              {
+                "id": "local-link",
+                "kind": "single",
+                "prompt": {
+                  "text": "Where does this link go?",
+                  "tr": "إلى أين يذهب هذا الرابط؟"
+                },
+                "code": "<a href=\"contact.html\">Contact</a>",
+                "options": [
+                  "To another page of my own site",
+                  "To a website called contact.html",
+                  "It downloads a file",
+                  "Nowhere, it is a title"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "contact.html is a page in the same folder as your page.",
+                  "tr": "contact.html صفحة في نفس مجلد صفحتك."
+                }
+              },
+              {
+                "id": "attribute",
+                "kind": "single",
+                "prompt": {
+                  "text": "In this code, what is href=\"…\"?",
+                  "tr": "في هذا الكود، ما هو ‎href=\"…\"‎؟"
+                },
+                "code": "<a href=\"https://youtube.com\">YouTube</a>",
+                "options": [
+                  "An attribute",
+                  "A tag",
+                  "The content",
+                  "A closing tag"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "attribute = \"value\" gives extra information to the tag.",
+                  "tr": "الخاصية = \"قيمة\" تعطي معلومة إضافية للوسم."
+                }
+              },
+              {
+                "id": "src",
+                "kind": "single",
+                "prompt": {
+                  "text": "In <img>, what is src?",
+                  "tr": "في ‎<img>‎، ما هو src؟"
+                },
+                "code": "<img src=\"cake.jpg\" alt=\"Chocolate cake\" width=\"300\">",
+                "options": [
+                  "The image file",
+                  "A description of the image",
+                  "The width",
+                  "The link of the page"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "src = the image file.",
+                  "tr": "src = ملف الصورة."
+                }
+              },
+              {
+                "id": "alt",
+                "kind": "single",
+                "prompt": {
+                  "text": "Which attribute describes an image?",
+                  "tr": "أي خاصية تصف الصورة؟"
+                },
+                "options": [
+                  "alt",
+                  "src",
+                  "href",
+                  "width"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "alt = a description, shown if the image doesn't load.",
+                  "tr": "alt = وصف يظهر إذا لم تُحمَّل الصورة."
+                }
+              },
+              {
+                "id": "img-bug",
+                "kind": "single",
+                "prompt": {
+                  "text": "What is the mistake?",
+                  "tr": "ما هو الخطأ؟"
+                },
+                "code": "<img src=\"logo.png>",
+                "options": [
+                  "A quote \" is missing after logo.png",
+                  "<img> needs </img>",
+                  "src must be href",
+                  "There is no mistake"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "Every value is between two quotes: src=\"logo.png\".",
+                  "tr": "كل قيمة بين علامتي تنصيص: src=\"logo.png\"."
+                }
+              },
+              {
+                "id": "header",
+                "kind": "single",
+                "prompt": {
+                  "text": "The logo and the menu go at the top, in…",
+                  "tr": "الشعار والقائمة في الأعلى، داخل…"
+                },
+                "options": [
+                  "<header>",
+                  "<footer>",
+                  "<main>",
+                  "<head>"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<header> = top of the page (visible). Don't mix it with <head> (hidden).",
+                  "tr": "‎<header>‎ = أعلى الصفحة (مرئي). لا تخلطه مع ‎<head>‎ (مخفي)."
+                }
+              },
+              {
+                "id": "nav",
+                "kind": "single",
+                "prompt": {
+                  "text": "The links of the menu go in…",
+                  "tr": "روابط القائمة توضع في…"
+                },
+                "options": [
+                  "<nav>",
+                  "<menu-links>",
+                  "<section>",
+                  "<footer>"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<nav> = the menu, usually inside <header>.",
+                  "tr": "‎<nav>‎ = القائمة، عادة داخل ‎<header>‎."
+                }
+              },
+              {
+                "id": "main-section",
+                "kind": "single",
+                "prompt": {
+                  "text": "The main content, cut in parts:",
+                  "tr": "المحتوى الرئيسي، مقسّمًا إلى أجزاء:"
+                },
+                "options": [
+                  "<main> with <section> inside",
+                  "<footer> with <nav> inside",
+                  "<head> with <body> inside",
+                  "<ul> with <h1> inside"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<main> = the content, <section> = one part of it.",
+                  "tr": "‎<main>‎ = المحتوى، ‎<section>‎ = جزء منه."
+                }
+              },
+              {
+                "id": "footer",
+                "kind": "single",
+                "prompt": {
+                  "text": "Address, phone and © go at the bottom, in…",
+                  "tr": "العنوان والهاتف و© في الأسفل، داخل…"
+                },
+                "options": [
+                  "<footer>",
+                  "<header>",
+                  "<nav>",
+                  "<title>"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<footer> = the bottom of the page.",
+                  "tr": "‎<footer>‎ = أسفل الصفحة."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "kind": "exercise",
+          "title": "Your first real page",
+          "title_tr": "صفحتك الحقيقية الأولى",
+          "data": {
+            "type": "html",
+            "file": "index.html",
+            "steps": [
+              {
+                "text": "Write the full skeleton yourself, without the ! shortcut: <!DOCTYPE html>, <html lang=\"en\">, <head>, <body>.",
+                "tr": "اكتب الهيكل كاملًا بنفسك بدون اختصار !: ‎<!DOCTYPE html>‎ و‎<html lang=\"en\">‎ و‎<head>‎ و‎<body>‎."
+              },
+              {
+                "text": "In the head: <meta charset=\"UTF-8\"> and a <title> with your name.",
+                "tr": "في الـ head: ‎<meta charset=\"UTF-8\">‎ و‎<title>‎ فيه اسمك."
+              },
+              {
+                "text": "In the body: a <p> with one sentence: Hello, I am … and I love …",
+                "tr": "في الـ body: فقرة ‎<p>‎ فيها جملة: Hello, I am … and I love …"
+              }
+            ],
+            "starter": "<!-- Write the whole page here, line by line -->\n",
+            "checks": [
+              {
+                "type": "source",
+                "label": "The file starts with <!DOCTYPE html>",
+                "pattern": "^\\s*<!doctype html>"
+              },
+              {
+                "type": "source",
+                "label": "<html> has a lang attribute",
+                "pattern": "<html[^>]*\\slang\\s*=\\s*[\"']?[a-z]"
+              },
+              {
+                "type": "source",
+                "label": "<head> has <meta charset=\"UTF-8\">",
+                "pattern": "<head[\\s>].*<meta[^>]*charset\\s*=\\s*[\"']?utf-8.*</head>"
+              },
+              {
+                "type": "source",
+                "label": "<head> has a <title> that is not empty",
+                "pattern": "<head[\\s>].*<title>\\s*[^<\\s][^<]*</title>.*</head>"
+              },
+              {
+                "type": "source",
+                "label": "The page has <body> … </body> and ends with </html>",
+                "pattern": "<body[\\s>].*</body>\\s*</html>\\s*$"
+              },
+              {
+                "type": "text",
+                "label": "A <p> with: Hello, I am …",
+                "selector": "p",
+                "pattern": "hello,?\\s+i\\s*am\\s+\\S+"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "exercise",
+          "title": "A recipe page",
+          "title_tr": "صفحة وصفة طبخ",
+          "data": {
+            "type": "html",
+            "file": "recipe.html",
+            "steps": [
+              {
+                "text": "An <h1> with the name of a dish you love, then a <p> to describe it.",
+                "tr": "عنوان ‎<h1>‎ باسم طبق تحبه، ثم فقرة ‎<p>‎ تصفه."
+              },
+              {
+                "text": "An <h2> Ingredients with a <ul> of 5 ingredients.",
+                "tr": "عنوان ‎<h2>‎ Ingredients مع قائمة ‎<ul>‎ من 5 مكونات."
+              },
+              {
+                "text": "An <hr> between the two parts.",
+                "tr": "خط ‎<hr>‎ بين الجزأين."
+              },
+              {
+                "text": "An <h2> Steps with an <ol> of 4 steps.",
+                "tr": "عنوان ‎<h2>‎ Steps مع قائمة ‎<ol>‎ من 4 خطوات."
+              },
+              {
+                "text": "Put one important word in <strong>.",
+                "tr": "ضع كلمة مهمة داخل ‎<strong>‎."
+              },
+              {
+                "text": "At the end: Serves 4 people in <em>.",
+                "tr": "في النهاية: Serves 4 people داخل ‎<em>‎."
+              }
+            ],
+            "starter": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <title>Recipe</title>\n</head>\n<body>\n\n</body>\n</html>\n",
+            "checks": [
+              {
+                "type": "exists",
+                "label": "Exactly one <h1>",
+                "selector": "h1",
+                "min": 1,
+                "max": 1
+              },
+              {
+                "type": "text",
+                "label": "A <p> that describes the dish",
+                "selector": "p",
+                "pattern": "\\S.{4,}"
+              },
+              {
+                "type": "text",
+                "label": "An <h2> Ingredients",
+                "selector": "h2",
+                "pattern": "ingredient"
+              },
+              {
+                "type": "text",
+                "label": "An <h2> Steps",
+                "selector": "h2",
+                "pattern": "step"
+              },
+              {
+                "type": "contains",
+                "label": "A <ul> with at least 5 <li>",
+                "selector": "ul",
+                "child": "li",
+                "min": 5
+              },
+              {
+                "type": "contains",
+                "label": "An <ol> with at least 4 <li>",
+                "selector": "ol",
+                "child": "li",
+                "min": 4
+              },
+              {
+                "type": "order",
+                "label": "The <ul> is under Ingredients, the <ol> is under Steps",
+                "patterns": [
+                  "<h2[^>]*>[^<]*ingredient",
+                  "<ul",
+                  "<h2[^>]*>[^<]*step",
+                  "<ol"
+                ]
+              },
+              {
+                "type": "order",
+                "label": "An <hr> between the two parts",
+                "patterns": [
+                  "<h2[^>]*>[^<]*ingredient",
+                  "<hr",
+                  "<h2[^>]*>[^<]*step"
+                ]
+              },
+              {
+                "type": "text",
+                "label": "One word in <strong>",
+                "selector": "strong",
+                "pattern": "\\S"
+              },
+              {
+                "type": "text",
+                "label": "Serves 4 people in <em>",
+                "selector": "em",
+                "pattern": "serves\\s*4"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "exercise",
+          "title": "Find the 6 mistakes",
+          "title_tr": "جد الأخطاء الستة",
+          "data": {
+            "type": "html",
+            "file": "bugs.html",
+            "steps": [
+              {
+                "text": "Read the code line by line. There are 6 mistakes.",
+                "tr": "اقرأ الكود سطرًا بسطر. فيه 6 أخطاء."
+              },
+              {
+                "text": "Fix each mistake directly in the code.",
+                "tr": "أصلح كل خطأ مباشرة في الكود."
+              },
+              {
+                "text": "Click Check: each mistake you fix turns green.",
+                "tr": "اضغط Check: كل خطأ تصلحه يصبح أخضر."
+              }
+            ],
+            "starter": "<!DOCTYPE html>\n<html>\n<head>\n    <title>My shop<title>\n</head>\n<body>\n    <h1>Welcome</h2>\n    <p>Our <strong>best</p></strong>\n    <ul>\n        <li>Cakes\n        <li>Cookies</li>\n    </ul>\n    <img src=\"logo.png>\n    <a href=\"contact.html\">Contact\n</body>\n</html>\n",
+            "checks": [
+              {
+                "type": "source",
+                "label": "Mistake 1: the <title> is closed",
+                "pattern": "<title>\\s*my shop\\s*</title>"
+              },
+              {
+                "type": "source",
+                "label": "Mistake 2: <h1> closes with </h1>",
+                "pattern": "<h1>\\s*welcome\\s*</h1>"
+              },
+              {
+                "type": "source",
+                "label": "Mistake 3: </strong> comes before </p>",
+                "pattern": "<p>\\s*our\\s*<strong>\\s*best\\s*</strong>\\s*</p>"
+              },
+              {
+                "type": "source",
+                "label": "Mistake 4: the Cakes <li> is closed",
+                "pattern": "<li>\\s*cakes\\s*</li>"
+              },
+              {
+                "type": "source",
+                "label": "Mistake 5: src=\"logo.png\" has its 2 quotes",
+                "pattern": "<img[^>]*src=\"logo\\.png\""
+              },
+              {
+                "type": "source",
+                "label": "Mistake 6: the Contact link is closed with </a>",
+                "pattern": "<a href=\"contact\\.html\">\\s*contact\\s*</a>"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "exercise",
+          "title": "My favourite place",
+          "title_tr": "مكاني المفضل",
+          "data": {
+            "type": "html",
+            "file": "place.html",
+            "steps": [
+              {
+                "text": "An <h1>: a place you love (a city, a beach, a café…).",
+                "tr": "عنوان ‎<h1>‎: مكان تحبه (مدينة، شاطئ، مقهى…)."
+              },
+              {
+                "text": "Show a photo of it with <img>, src and alt. Here you can use an image link from the internet (right click on an image → Copy image address).",
+                "tr": "اعرض صورة له بـ ‎<img>‎ مع src وalt. هنا يمكنك استعمال رابط صورة من الإنترنت (زر يمين على الصورة ← نسخ عنوان الصورة)."
+              },
+              {
+                "text": "A <p>: why you love it.",
+                "tr": "فقرة ‎<p>‎: لماذا تحبه."
+              },
+              {
+                "text": "A link to its Google Maps page, opening in a new tab.",
+                "tr": "رابط لصفحته في Google Maps يفتح في تبويب جديد."
+              }
+            ],
+            "starter": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <title>My favourite place</title>\n</head>\n<body>\n\n</body>\n</html>\n",
+            "checks": [
+              {
+                "type": "text",
+                "label": "An <h1> with the name of the place",
+                "selector": "h1",
+                "pattern": "\\S"
+              },
+              {
+                "type": "exists",
+                "label": "An <img> with a src",
+                "selector": "img[src]:not([src=\"\"])"
+              },
+              {
+                "type": "exists",
+                "label": "The <img> has an alt that is not empty",
+                "selector": "img[alt]:not([alt=\"\"])"
+              },
+              {
+                "type": "text",
+                "label": "A <p> that says why you love it",
+                "selector": "p",
+                "pattern": "\\S.{4,}"
+              },
+              {
+                "type": "exists",
+                "label": "A link <a> to Google Maps",
+                "selector": "a[href*=\"google.\"][href*=\"maps\"], a[href*=\"maps.app.goo.gl\"], a[href*=\"goo.gl/maps\"]"
+              },
+              {
+                "type": "exists",
+                "label": "The link opens in a new tab (target=\"_blank\")",
+                "selector": "a[target=\"_blank\"]"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "exercise",
+          "title": "Build the page from the sketch: Djisr Coffee",
+          "title_tr": "ابنِ الصفحة من الرسم: Djisr Coffee",
+          "data": {
+            "type": "html",
+            "file": "coffee.html",
+            "steps": [
+              {
+                "text": "A <header> with an <h1> and a <nav> of 3 links: Home · Menu · Contact.",
+                "tr": "‎<header>‎ فيه ‎<h1>‎ و‎<nav>‎ بـ 3 روابط: Home · Menu · Contact."
+              },
+              {
+                "text": "A <main> with 3 <section>, each one with an <h2>: About us · Our menu · Opening hours.",
+                "tr": "‎<main>‎ فيه 3 ‎<section>‎، كل واحد بعنوان ‎<h2>‎: About us · Our menu · Opening hours."
+              },
+              {
+                "text": "About us: a <p> and an <img>. Our menu: a <ul> of 5 drinks. Opening hours: an <ol>.",
+                "tr": "About us: فقرة ‎<p>‎ وصورة ‎<img>‎. Our menu: قائمة ‎<ul>‎ من 5 مشروبات. Opening hours: قائمة ‎<ol>‎."
+              },
+              {
+                "text": "A <footer> with the address, the phone and © 2026.",
+                "tr": "‎<footer>‎ فيه العنوان والهاتف و© 2026."
+              }
+            ],
+            "starter": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <title>Djisr Coffee</title>\n</head>\n<body>\n\n</body>\n</html>\n",
+            "checks": [
+              {
+                "type": "exists",
+                "label": "A <header> with an <h1> inside",
+                "selector": "header h1"
+              },
+              {
+                "type": "exists",
+                "label": "A <nav> inside the <header>",
+                "selector": "header nav"
+              },
+              {
+                "type": "exists",
+                "label": "The <nav> has 3 links <a>",
+                "selector": "nav a",
+                "min": 3
+              },
+              {
+                "type": "exists",
+                "label": "A <main>",
+                "selector": "main"
+              },
+              {
+                "type": "exists",
+                "label": "3 <section> inside <main>",
+                "selector": "main section",
+                "min": 3
+              },
+              {
+                "type": "every",
+                "label": "Each <section> has an <h2>",
+                "selector": "main section",
+                "child": "h2",
+                "min": 3
+              },
+              {
+                "type": "exists",
+                "label": "A <p> in the sections",
+                "selector": "main section p"
+              },
+              {
+                "type": "exists",
+                "label": "An <img> in the sections",
+                "selector": "main section img"
+              },
+              {
+                "type": "contains",
+                "label": "A <ul> with 5 drinks",
+                "selector": "main ul",
+                "child": "li",
+                "min": 5
+              },
+              {
+                "type": "exists",
+                "label": "An <ol> for the opening hours",
+                "selector": "main ol li"
+              },
+              {
+                "type": "order",
+                "label": "A <footer> with ©, after <main>",
+                "patterns": [
+                  "</main>",
+                  "<footer",
+                  "(©|&copy;)",
+                  "</footer>"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "kind": "exercise",
+          "title": "Final challenge: your CV page",
+          "title_tr": "التحدي النهائي: صفحة سيرتك الذاتية",
+          "data": {
+            "type": "html",
+            "file": "cv.html",
+            "steps": [
+              {
+                "text": "The full skeleton, with your name in the <title>.",
+                "tr": "الهيكل الكامل، واسمك في ‎<title>‎."
+              },
+              {
+                "text": "<header>: your name in <h1> + a <nav>: About · Skills · Contact.",
+                "tr": "‎<header>‎: اسمك في ‎<h1>‎ + ‎<nav>‎: About · Skills · Contact."
+              },
+              {
+                "text": "Section About me: your photo (<img> + alt) and a <p> with <strong> and <em>.",
+                "tr": "قسم About me: صورتك (‎<img>‎ + alt) وفقرة ‎<p>‎ فيها ‎<strong>‎ و‎<em>‎."
+              },
+              {
+                "text": "Section Skills: a <ul> of 5 skills.",
+                "tr": "قسم Skills: قائمة ‎<ul>‎ من 5 مهارات."
+              },
+              {
+                "text": "Section My goals: an <ol> of 3 goals.",
+                "tr": "قسم My goals: قائمة ‎<ol>‎ من 3 أهداف."
+              },
+              {
+                "text": "<footer>: your email and a link to your Instagram or LinkedIn (new tab).",
+                "tr": "‎<footer>‎: بريدك ورابط إلى Instagram أو LinkedIn (تبويب جديد)."
+              }
+            ],
+            "starter": "",
+            "checks": [
+              {
+                "type": "source",
+                "label": "The file starts with <!DOCTYPE html>",
+                "pattern": "^\\s*<!doctype html>"
+              },
+              {
+                "type": "source",
+                "label": "<html> has a lang attribute",
+                "pattern": "<html[^>]*\\slang\\s*=\\s*[\"']?[a-z]"
+              },
+              {
+                "type": "source",
+                "label": "<head> has <meta charset=\"UTF-8\">",
+                "pattern": "<head[\\s>].*<meta[^>]*charset\\s*=\\s*[\"']?utf-8.*</head>"
+              },
+              {
+                "type": "source",
+                "label": "<head> has a <title> that is not empty",
+                "pattern": "<head[\\s>].*<title>\\s*[^<\\s][^<]*</title>.*</head>"
+              },
+              {
+                "type": "source",
+                "label": "The page has <body> … </body> and ends with </html>",
+                "pattern": "<body[\\s>].*</body>\\s*</html>\\s*$"
+              },
+              {
+                "type": "text",
+                "label": "<header> with your name in <h1>",
+                "selector": "header h1",
+                "pattern": "\\S\\S"
+              },
+              {
+                "type": "exists",
+                "label": "A <nav> with 3 links",
+                "selector": "nav a",
+                "min": 3
+              },
+              {
+                "type": "exists",
+                "label": "At least 3 <section>",
+                "selector": "section",
+                "min": 3
+              },
+              {
+                "type": "exists",
+                "label": "An <img> with alt",
+                "selector": "img[alt]:not([alt=\"\"])"
+              },
+              {
+                "type": "every",
+                "label": "A <p> with <strong> inside",
+                "selector": "p:has(strong)",
+                "child": "strong"
+              },
+              {
+                "type": "exists",
+                "label": "<em> inside a <p>",
+                "selector": "p em"
+              },
+              {
+                "type": "contains",
+                "label": "A <ul> of 5 skills",
+                "selector": "ul",
+                "child": "li",
+                "min": 5
+              },
+              {
+                "type": "contains",
+                "label": "An <ol> of 3 goals",
+                "selector": "ol",
+                "child": "li",
+                "min": 3
+              },
+              {
+                "type": "source",
+                "label": "A <footer> with your email",
+                "pattern": "<footer.*[^\\s@<>]+@[^\\s@<>]+\\.[a-z]+.*</footer>"
+              },
+              {
+                "type": "exists",
+                "label": "A link to Instagram or LinkedIn in a new tab",
+                "selector": "a[target=\"_blank\"][href*=\"instagram.com\"], a[target=\"_blank\"][href*=\"linkedin.com\"]"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Session 2 · Tables, forms, media & the rest of HTML",
+      "title_tr": "الجداول، النماذج، الوسائط وبقية HTML",
+      "published": true,
+      "activities": [
+        {
+          "kind": "quiz",
+          "title": "Tables",
+          "title_tr": "الجداول",
+          "data": {
+            "questions": [
+              {
+                "id": "tr",
+                "kind": "single",
+                "prompt": {
+                  "text": "Which tag makes one row of a table?",
+                  "tr": "أي وسم يصنع صفًا واحدًا في الجدول؟"
+                },
+                "options": [
+                  "<tr>",
+                  "<td>",
+                  "<th>",
+                  "<row>"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<tr> = table row.",
+                  "tr": "‎<tr>‎ = صف في الجدول."
+                }
+              },
+              {
+                "id": "th",
+                "kind": "single",
+                "prompt": {
+                  "text": "The title cells of a table (bold): th or td?",
+                  "tr": "خلايا العناوين في الجدول (عريضة): th أم td؟"
+                },
+                "options": [
+                  "<th>",
+                  "<td>",
+                  "<tr>",
+                  "<caption>"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<th> = table header, a title cell. <td> = a normal cell.",
+                  "tr": "‎<th>‎ = خلية عنوان. ‎<td>‎ = خلية عادية."
+                }
+              },
+              {
+                "id": "td",
+                "kind": "single",
+                "prompt": {
+                  "text": "A normal cell with data is…",
+                  "tr": "الخلية العادية التي فيها بيانات هي…"
+                },
+                "options": [
+                  "<td>",
+                  "<th>",
+                  "<tr>",
+                  "<cell>"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<td> = table data.",
+                  "tr": "‎<td>‎ = بيانات الجدول."
+                }
+              },
+              {
+                "id": "colspan3",
+                "kind": "single",
+                "prompt": {
+                  "text": "A cell that takes 3 columns: which attribute?",
+                  "tr": "خلية تأخذ 3 أعمدة: أي خاصية؟"
+                },
+                "options": [
+                  "colspan=\"3\"",
+                  "rowspan=\"3\"",
+                  "cols=\"3\"",
+                  "span=\"3\""
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "colspan = columns (left to right).",
+                  "tr": "colspan = أعمدة (من اليسار إلى اليمين)."
+                }
+              },
+              {
+                "id": "rowspan2",
+                "kind": "single",
+                "prompt": {
+                  "text": "A cell that takes 2 rows: which attribute?",
+                  "tr": "خلية تأخذ صفين: أي خاصية؟"
+                },
+                "options": [
+                  "rowspan=\"2\"",
+                  "colspan=\"2\"",
+                  "rows=\"2\"",
+                  "height=\"2\""
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "rowspan = rows (top to bottom).",
+                  "tr": "rowspan = صفوف (من الأعلى إلى الأسفل)."
+                }
+              },
+              {
+                "id": "caption",
+                "kind": "single",
+                "prompt": {
+                  "text": "Which tag gives a title to the table, above it?",
+                  "tr": "أي وسم يعطي عنوانًا للجدول فوقه؟"
+                },
+                "options": [
+                  "<caption>",
+                  "<title>",
+                  "<th>",
+                  "<h1>"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<caption> is the title of the table.",
+                  "tr": "‎<caption>‎ هو عنوان الجدول."
+                }
+              },
+              {
+                "id": "thead",
+                "kind": "single",
+                "prompt": {
+                  "text": "Which tag groups the header rows?",
+                  "tr": "أي وسم يجمع صفوف العناوين؟"
+                },
+                "options": [
+                  "<thead>",
+                  "<tbody>",
+                  "<header>",
+                  "<head>"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<thead> = header rows, <tbody> = data rows.",
+                  "tr": "‎<thead>‎ = صفوف العناوين، ‎<tbody>‎ = صفوف البيانات."
+                }
+              },
+              {
+                "id": "tbody",
+                "kind": "single",
+                "prompt": {
+                  "text": "Which tag groups the data rows?",
+                  "tr": "أي وسم يجمع صفوف البيانات؟"
+                },
+                "options": [
+                  "<tbody>",
+                  "<thead>",
+                  "<body>",
+                  "<main>"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<tbody> = the body of the table.",
+                  "tr": "‎<tbody>‎ = جسم الجدول."
+                }
+              },
+              {
+                "id": "cirta-standard",
+                "kind": "single",
+                "prompt": {
+                  "text": "Hôtel Cirta: the cell \"Standard\" is next to 2 rooms (Single and Double). Which attribute?",
+                  "tr": "فندق سيرتا: الخلية \"Standard\" بجانب غرفتين (Single وDouble). أي خاصية؟"
+                },
+                "options": [
+                  "rowspan=\"2\"",
+                  "colspan=\"2\"",
+                  "rowspan=\"1\"",
+                  "border=\"2\""
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "One cell on 2 rows → rowspan=\"2\".",
+                  "tr": "خلية واحدة على صفين ← rowspan=\"2\"."
+                }
+              },
+              {
+                "id": "cirta-suite",
+                "kind": "single",
+                "prompt": {
+                  "text": "Hôtel Cirta: \"35 000 DA all year\" covers Low season AND High season. Which attribute?",
+                  "tr": "فندق سيرتا: \"35 000 DA all year\" تغطي الموسم المنخفض والمرتفع. أي خاصية؟"
+                },
+                "options": [
+                  "colspan=\"2\"",
+                  "rowspan=\"2\"",
+                  "colspan=\"35000\"",
+                  "span=\"year\""
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "One cell on 2 columns → colspan=\"2\".",
+                  "tr": "خلية واحدة على عمودين ← colspan=\"2\"."
+                }
+              },
+              {
+                "id": "count-cells",
+                "kind": "single",
+                "prompt": {
+                  "text": "The table has 3 columns. This row has one cell with colspan=\"2\". How many more <td> does the row need?",
+                  "tr": "الجدول فيه 3 أعمدة. هذا الصف فيه خلية بـ colspan=\"2\". كم ‎<td>‎ إضافية يحتاج الصف؟"
+                },
+                "code": "<tr><td colspan=\"2\">Royal Suite</td> … </tr>",
+                "options": [
+                  "1",
+                  "2",
+                  "3",
+                  "0"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "2 columns are taken, 1 is left.",
+                  "tr": "عمودان مأخوذان، يبقى عمود واحد."
+                }
+              },
+              {
+                "id": "border",
+                "kind": "single",
+                "prompt": {
+                  "text": "Before CSS, which attribute shows lines around the cells?",
+                  "tr": "قبل CSS، أي خاصية تُظهر خطوطًا حول الخلايا؟"
+                },
+                "options": [
+                  "border=\"1\"",
+                  "line=\"1\"",
+                  "frame=\"yes\"",
+                  "grid=\"1\""
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<table border=\"1\">.",
+                  "tr": "‎<table border=\"1\">‎."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "kind": "quiz",
+          "title": "Forms",
+          "title_tr": "النماذج",
+          "data": {
+            "questions": [
+              {
+                "id": "form-tag",
+                "kind": "single",
+                "prompt": {
+                  "text": "Which tag is around the whole form?",
+                  "tr": "أي وسم يحيط بالنموذج كله؟"
+                },
+                "options": [
+                  "<form>",
+                  "<input>",
+                  "<label>",
+                  "<fieldset-all>"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<form> … </form> contains all the fields and the button.",
+                  "tr": "‎<form>‎ يحتوي كل الحقول والزر."
+                }
+              },
+              {
+                "id": "label-for",
+                "kind": "single",
+                "prompt": {
+                  "text": "In <label for=\"email\">, the value of for must be the same as…",
+                  "tr": "في ‎<label for=\"email\">‎، قيمة for يجب أن تساوي…"
+                },
+                "options": [
+                  "the id of the input",
+                  "the name of the input",
+                  "the type of the input",
+                  "the placeholder"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "for = the id of its input. Click the label → the cursor jumps in.",
+                  "tr": "for = id الحقل. انقر على الـ label ← يقفز المؤشر إلى الحقل."
+                }
+              },
+              {
+                "id": "placeholder",
+                "kind": "single",
+                "prompt": {
+                  "text": "What is a placeholder?",
+                  "tr": "ما هو الـ placeholder؟"
+                },
+                "options": [
+                  "A grey example inside the box",
+                  "The name of the data",
+                  "A required field",
+                  "The send button"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "placeholder = a grey example, it disappears when you type.",
+                  "tr": "placeholder = مثال رمادي يختفي عند الكتابة."
+                }
+              },
+              {
+                "id": "type-email",
+                "kind": "single",
+                "prompt": {
+                  "text": "An email field: which type?",
+                  "tr": "حقل بريد إلكتروني: أي type؟"
+                },
+                "options": [
+                  "type=\"email\"",
+                  "type=\"text\"",
+                  "type=\"mail\"",
+                  "type=\"tel\""
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "type=\"email\" checks the @ and opens the email keyboard on a phone.",
+                  "tr": "type=\"email\" يتحقق من @ ويفتح لوحة مفاتيح البريد في الهاتف."
+                }
+              },
+              {
+                "id": "type-tel",
+                "kind": "single",
+                "prompt": {
+                  "text": "A phone number field: which type?",
+                  "tr": "حقل رقم الهاتف: أي type؟"
+                },
+                "options": [
+                  "type=\"tel\"",
+                  "type=\"phone\"",
+                  "type=\"number\"",
+                  "type=\"text\""
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "type=\"tel\" opens the number keyboard on a phone.",
+                  "tr": "type=\"tel\" يفتح لوحة الأرقام في الهاتف."
+                }
+              },
+              {
+                "id": "type-password",
+                "kind": "single",
+                "prompt": {
+                  "text": "Which type hides the letters with ●●●?",
+                  "tr": "أي type يُخفي الحروف بـ ●●●؟"
+                },
+                "options": [
+                  "type=\"password\"",
+                  "type=\"hidden\"",
+                  "type=\"secret\"",
+                  "type=\"text\""
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "type=\"password\".",
+                  "tr": "type=\"password\"."
+                }
+              },
+              {
+                "id": "type-file",
+                "kind": "single",
+                "prompt": {
+                  "text": "To send a photo (ID card, CV…): which type?",
+                  "tr": "لإرسال صورة (بطاقة هوية، سيرة ذاتية…): أي type؟"
+                },
+                "options": [
+                  "type=\"file\"",
+                  "type=\"image\"",
+                  "type=\"photo\"",
+                  "type=\"upload\""
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "type=\"file\" shows \"Choose file\".",
+                  "tr": "type=\"file\" يُظهر \"Choose file\"."
+                }
+              },
+              {
+                "id": "type-date",
+                "kind": "single",
+                "prompt": {
+                  "text": "Date of birth: which type?",
+                  "tr": "تاريخ الميلاد: أي type؟"
+                },
+                "options": [
+                  "type=\"date\"",
+                  "type=\"birthday\"",
+                  "type=\"time\"",
+                  "type=\"number\""
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "type=\"date\" opens a calendar.",
+                  "tr": "type=\"date\" يفتح تقويمًا."
+                }
+              },
+              {
+                "id": "radio",
+                "kind": "single",
+                "prompt": {
+                  "text": "Choose ONE size (Small, Medium, Big): which input?",
+                  "tr": "اختر مقاسًا واحدًا (صغير، متوسط، كبير): أي input؟"
+                },
+                "options": [
+                  "type=\"radio\"",
+                  "type=\"checkbox\"",
+                  "type=\"select\"",
+                  "type=\"text\""
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "radio = one choice. checkbox = many choices.",
+                  "tr": "radio = اختيار واحد. checkbox = عدة اختيارات."
+                }
+              },
+              {
+                "id": "radio-name",
+                "kind": "single",
+                "prompt": {
+                  "text": "Why must 3 radio buttons have the same name?",
+                  "tr": "لماذا يجب أن تحمل 3 أزرار radio نفس الـ name؟"
+                },
+                "options": [
+                  "So only one of them can be chosen",
+                  "So they all look the same",
+                  "So they are all required",
+                  "It is not needed"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "Same name = one group = only one can be chosen.",
+                  "tr": "نفس الـ name = مجموعة واحدة = اختيار واحد فقط."
+                }
+              },
+              {
+                "id": "checkbox",
+                "kind": "single",
+                "prompt": {
+                  "text": "Extras: Parking, Spa, Airport transfer (tick as many as you want):",
+                  "tr": "إضافات: Parking وSpa وAirport transfer (اختر ما تشاء):"
+                },
+                "options": [
+                  "type=\"checkbox\"",
+                  "type=\"radio\"",
+                  "<select>",
+                  "<textarea>"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "checkbox = tick as many as you want.",
+                  "tr": "checkbox = اختر ما تشاء."
+                }
+              },
+              {
+                "id": "select",
+                "kind": "single",
+                "prompt": {
+                  "text": "A menu that opens, with a list of wilayas:",
+                  "tr": "قائمة تنفتح، فيها قائمة الولايات:"
+                },
+                "options": [
+                  "<select> with <option> inside",
+                  "<ul> with <li> inside",
+                  "<input type=\"list\">",
+                  "<menu>"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<select> + <option>.",
+                  "tr": "‎<select>‎ + ‎<option>‎."
+                }
+              },
+              {
+                "id": "textarea",
+                "kind": "single",
+                "prompt": {
+                  "text": "A big box for a long message:",
+                  "tr": "مربع كبير لرسالة طويلة:"
+                },
+                "options": [
+                  "<textarea>",
+                  "<input type=\"text\">",
+                  "<input type=\"message\">",
+                  "<p>"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<textarea> for long text.",
+                  "tr": "‎<textarea>‎ للنصوص الطويلة."
+                }
+              },
+              {
+                "id": "required",
+                "kind": "single",
+                "prompt": {
+                  "text": "Which attribute makes a field impossible to leave empty?",
+                  "tr": "أي خاصية تمنع ترك الحقل فارغًا؟"
+                },
+                "options": [
+                  "required",
+                  "disabled",
+                  "readonly",
+                  "value"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "required: the browser refuses to send if it's empty.",
+                  "tr": "required: المتصفح يرفض الإرسال إذا كان فارغًا."
+                }
+              },
+              {
+                "id": "minlength",
+                "kind": "single",
+                "prompt": {
+                  "text": "The password must have at least 8 letters:",
+                  "tr": "كلمة السر يجب أن تحوي 8 أحرف على الأقل:"
+                },
+                "options": [
+                  "minlength=\"8\"",
+                  "min=\"8\"",
+                  "maxlength=\"8\"",
+                  "size=\"8\""
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "minlength = minimum number of letters. min = minimum number (for numbers and dates).",
+                  "tr": "minlength = أقل عدد من الحروف. min = أصغر قيمة (للأرقام والتواريخ)."
+                }
+              },
+              {
+                "id": "min-max",
+                "kind": "single",
+                "prompt": {
+                  "text": "Age from 18 to 60:",
+                  "tr": "العمر من 18 إلى 60:"
+                },
+                "options": [
+                  "<input type=\"number\" min=\"18\" max=\"60\">",
+                  "<input type=\"number\" minlength=\"18\" maxlength=\"60\">",
+                  "<input type=\"text\" min=\"18\" max=\"60\">",
+                  "<input type=\"age\" from=\"18\" to=\"60\">"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "type=\"number\" with min and max.",
+                  "tr": "type=\"number\" مع min وmax."
+                }
+              },
+              {
+                "id": "adults",
+                "kind": "single",
+                "prompt": {
+                  "text": "Hôtel Cirta: Adults from 1 to 4, 2 by default:",
+                  "tr": "فندق سيرتا: البالغون من 1 إلى 4، و2 افتراضيًا:"
+                },
+                "options": [
+                  "<input type=\"number\" min=\"1\" max=\"4\" value=\"2\">",
+                  "<input type=\"number\" min=\"1\" max=\"4\" placeholder=\"2\">",
+                  "<input type=\"number\" min=\"2\" max=\"4\">",
+                  "<input type=\"text\" value=\"1-4\">"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "value = the start value. A placeholder is only a grey example, not a value.",
+                  "tr": "value = القيمة الابتدائية. الـ placeholder مجرد مثال رمادي وليس قيمة."
+                }
+              },
+              {
+                "id": "checked",
+                "kind": "single",
+                "prompt": {
+                  "text": "A radio button chosen by default:",
+                  "tr": "زر radio مختار افتراضيًا:"
+                },
+                "options": [
+                  "checked",
+                  "selected",
+                  "default",
+                  "required"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "checked for radio and checkbox. selected for an <option>.",
+                  "tr": "checked للـ radio والـ checkbox. selected للـ ‎<option>‎."
+                }
+              },
+              {
+                "id": "selected",
+                "kind": "single",
+                "prompt": {
+                  "text": "An <option> chosen by default in a <select>:",
+                  "tr": "‎<option>‎ مختار افتراضيًا في ‎<select>‎:"
+                },
+                "options": [
+                  "selected",
+                  "checked",
+                  "value",
+                  "default"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<option selected>Standard Double</option>.",
+                  "tr": "‎<option selected>Standard Double</option>‎."
+                }
+              },
+              {
+                "id": "button",
+                "kind": "single",
+                "prompt": {
+                  "text": "Which button sends the form?",
+                  "tr": "أي زر يرسل النموذج؟"
+                },
+                "options": [
+                  "<button type=\"submit\">Send</button>",
+                  "<a href=\"send\">Send</a>",
+                  "<input type=\"text\" value=\"Send\">",
+                  "<send>Send</send>"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<button type=\"submit\"> sends the form.",
+                  "tr": "‎<button type=\"submit\">‎ يرسل النموذج."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "kind": "quiz",
+          "title": "Video, audio, maps and the head",
+          "title_tr": "الفيديو، الصوت، الخرائط والـ head",
+          "data": {
+            "questions": [
+              {
+                "id": "video",
+                "kind": "single",
+                "prompt": {
+                  "text": "Show a video with play, pause and volume:",
+                  "tr": "عرض فيديو مع تشغيل وإيقاف وصوت:"
+                },
+                "options": [
+                  "<video src=\"intro.mp4\" width=\"400\" controls></video>",
+                  "<video src=\"intro.mp4\" width=\"400\"></video>",
+                  "<img src=\"intro.mp4\" controls>",
+                  "<audio src=\"intro.mp4\" controls></audio>"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "controls shows play, pause and volume.",
+                  "tr": "controls تُظهر أزرار التشغيل والإيقاف والصوت."
+                }
+              },
+              {
+                "id": "loop",
+                "kind": "single",
+                "prompt": {
+                  "text": "Music that plays again and again:",
+                  "tr": "موسيقى تُعاد مرة بعد مرة:"
+                },
+                "options": [
+                  "loop",
+                  "autoplay",
+                  "repeat",
+                  "again"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<audio src=\"relax.mp3\" controls loop>.",
+                  "tr": "‎<audio src=\"relax.mp3\" controls loop>‎."
+                }
+              },
+              {
+                "id": "autoplay",
+                "kind": "single",
+                "prompt": {
+                  "text": "A video that starts alone, with no sound:",
+                  "tr": "فيديو يبدأ وحده بدون صوت:"
+                },
+                "options": [
+                  "autoplay muted",
+                  "controls loop",
+                  "start silent",
+                  "play nosound"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "autoplay muted.",
+                  "tr": "autoplay muted."
+                }
+              },
+              {
+                "id": "iframe",
+                "kind": "single",
+                "prompt": {
+                  "text": "Which tag shows a YouTube video inside your page?",
+                  "tr": "أي وسم يُظهر فيديو YouTube داخل صفحتك؟"
+                },
+                "options": [
+                  "<iframe>",
+                  "<video>",
+                  "<a>",
+                  "<youtube>"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<iframe> = a window that shows another website inside yours.",
+                  "tr": "‎<iframe>‎ = نافذة تعرض موقعًا آخر داخل موقعك."
+                }
+              },
+              {
+                "id": "embed",
+                "kind": "single",
+                "prompt": {
+                  "text": "Where do you find the code of a YouTube video?",
+                  "tr": "أين تجد كود فيديو YouTube؟"
+                },
+                "options": [
+                  "Share → Embed → copy the code",
+                  "Right click → Save video",
+                  "In the URL bar only",
+                  "Settings → Quality"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "Under the video: Share → Embed. For Google Maps: Share → Embed a map.",
+                  "tr": "تحت الفيديو: Share ← Embed. لـ Google Maps: Share ← Embed a map."
+                }
+              },
+              {
+                "id": "viewport",
+                "kind": "single",
+                "prompt": {
+                  "text": "Which meta makes the page look right on a phone?",
+                  "tr": "أي meta تجعل الصفحة تظهر جيدًا في الهاتف؟"
+                },
+                "options": [
+                  "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+                  "<meta charset=\"UTF-8\">",
+                  "<meta name=\"description\" content=\"phone\">",
+                  "<meta name=\"phone\">"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "viewport = for phones.",
+                  "tr": "viewport = للهواتف."
+                }
+              },
+              {
+                "id": "description",
+                "kind": "single",
+                "prompt": {
+                  "text": "Where does <meta name=\"description\"> go?",
+                  "tr": "أين توضع ‎<meta name=\"description\">‎؟"
+                },
+                "options": [
+                  "In the <head>",
+                  "In the <body>",
+                  "In the <footer>",
+                  "In the <header>"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "All the <meta> and <link> go in the head.",
+                  "tr": "كل الـ ‎<meta>‎ والـ ‎<link>‎ في الـ head."
+                }
+              },
+              {
+                "id": "icon",
+                "kind": "single",
+                "prompt": {
+                  "text": "How do you add a tab icon logo.png?",
+                  "tr": "كيف تضيف أيقونة تبويب logo.png؟"
+                },
+                "options": [
+                  "<link rel=\"icon\" href=\"logo.png\">",
+                  "<img src=\"logo.png\" rel=\"icon\">",
+                  "<icon src=\"logo.png\">",
+                  "<meta icon=\"logo.png\">"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<link rel=\"icon\" href=\"logo.png\"> in the head.",
+                  "tr": "‎<link rel=\"icon\" href=\"logo.png\">‎ في الـ head."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "kind": "quiz",
+          "title": "div, span, class, id & special characters",
+          "title_tr": "div وspan وclass وid والرموز الخاصة",
+          "data": {
+            "questions": [
+              {
+                "id": "div",
+                "kind": "single",
+                "prompt": {
+                  "text": "<div> is…",
+                  "tr": "‎<div>‎ هو…"
+                },
+                "options": [
+                  "A big box that groups many elements and starts on a new line",
+                  "A small box around some words inside a line",
+                  "A title",
+                  "A link"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<div> = a big box.",
+                  "tr": "‎<div>‎ = علبة كبيرة."
+                }
+              },
+              {
+                "id": "span",
+                "kind": "single",
+                "prompt": {
+                  "text": "<span> is…",
+                  "tr": "‎<span>‎ هو…"
+                },
+                "options": [
+                  "A small box around some words, inside a line",
+                  "A big box that starts on a new line",
+                  "A table cell",
+                  "A space that never breaks"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "<span> = a small box, inside the line.",
+                  "tr": "‎<span>‎ = علبة صغيرة داخل السطر."
+                }
+              },
+              {
+                "id": "div-look",
+                "kind": "single",
+                "prompt": {
+                  "text": "What do <div> and <span> change on the screen alone?",
+                  "tr": "ماذا يغيّر ‎<div>‎ و‎<span>‎ وحدهما على الشاشة؟"
+                },
+                "options": [
+                  "Nothing: CSS will give them colours and places",
+                  "They make text bold",
+                  "They add a border",
+                  "They make text red"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "They change nothing. Next session, CSS will style them.",
+                  "tr": "لا يغيّران شيئًا. في الحصة القادمة، CSS ستعطيهما الشكل."
+                }
+              },
+              {
+                "id": "id-once",
+                "kind": "single",
+                "prompt": {
+                  "text": "class or id: which one can only be used once in the page?",
+                  "tr": "class أم id: أيهما يُستعمل مرة واحدة فقط في الصفحة؟"
+                },
+                "options": [
+                  "id",
+                  "class",
+                  "Both",
+                  "None"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "id = an ID card: unique. class = a uniform: many can share it.",
+                  "tr": "id = بطاقة هوية: فريد. class = زي موحد: يتشاركه الكثير."
+                }
+              },
+              {
+                "id": "two-classes",
+                "kind": "single",
+                "prompt": {
+                  "text": "How do you give an element 2 classes: card and promo?",
+                  "tr": "كيف تعطي عنصرًا صنفين: card وpromo؟"
+                },
+                "options": [
+                  "<div class=\"card promo\">",
+                  "<div class=\"card\" class=\"promo\">",
+                  "<div class=\"card, promo\">",
+                  "<div id=\"card promo\">"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "One class attribute, the names separated by a space.",
+                  "tr": "خاصية class واحدة، والأسماء مفصولة بمسافة."
+                }
+              },
+              {
+                "id": "jump",
+                "kind": "single",
+                "prompt": {
+                  "text": "A link that jumps to <div id=\"family\"> on the same page:",
+                  "tr": "رابط يقفز إلى ‎<div id=\"family\">‎ في نفس الصفحة:"
+                },
+                "options": [
+                  "<a href=\"#family\">",
+                  "<a href=\"family\">",
+                  "<a href=\".family\">",
+                  "<a href=\"family.html\">"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "# + the id.",
+                  "tr": "# + الـ id."
+                }
+              },
+              {
+                "id": "lt",
+                "kind": "single",
+                "prompt": {
+                  "text": "To show < on the page, you write…",
+                  "tr": "لإظهار > في الصفحة، تكتب…"
+                },
+                "options": [
+                  "&lt;",
+                  "&gt;",
+                  "&less;",
+                  "<<"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "&lt; = < (less than). &gt; = >.",
+                  "tr": "‎&lt;‎ = ‎<‎. ‎&gt;‎ = ‎>‎."
+                }
+              },
+              {
+                "id": "copy",
+                "kind": "single",
+                "prompt": {
+                  "text": "To show ©, you write…",
+                  "tr": "لإظهار ©، تكتب…"
+                },
+                "options": [
+                  "&copy;",
+                  "&c;",
+                  "(c)",
+                  "&copyright"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "&copy; = ©.",
+                  "tr": "‎&copy;‎ = ©."
+                }
+              },
+              {
+                "id": "amp",
+                "kind": "single",
+                "prompt": {
+                  "text": "Hôtel Cirta & Spa: to show &, you write…",
+                  "tr": "Hôtel Cirta & Spa: لإظهار &، تكتب…"
+                },
+                "options": [
+                  "&amp;",
+                  "&and;",
+                  "&&",
+                  "&et;"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "&amp; = &.",
+                  "tr": "‎&amp;‎ = &."
+                }
+              },
+              {
+                "id": "nbsp",
+                "kind": "single",
+                "prompt": {
+                  "text": "Why write 250&nbsp;DA?",
+                  "tr": "لماذا نكتب ‎250&nbsp;DA‎؟"
+                },
+                "options": [
+                  "So 250 and DA never break on two lines",
+                  "To make the price bold",
+                  "To add 5 spaces",
+                  "To hide the price"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "&nbsp; = a space that never breaks.",
+                  "tr": "‎&nbsp;‎ = مسافة لا تنقسم أبدًا."
+                }
+              },
+              {
+                "id": "find-class",
+                "kind": "single",
+                "prompt": {
+                  "text": "In this code, how many elements have the class card?",
+                  "tr": "في هذا الكود، كم عنصرًا له الصنف card؟"
+                },
+                "code": "<div id=\"menu\">\n  <div class=\"card\">Espresso</div>\n  <div class=\"card\">Tea</div>\n  <div class=\"card promo\">Cappuccino</div>\n</div>",
+                "options": [
+                  "3",
+                  "2",
+                  "1",
+                  "4"
+                ],
+                "answer": [
+                  0
+                ],
+                "explain": {
+                  "text": "Cappuccino has 2 classes: card and promo.",
+                  "tr": "Cappuccino له صنفان: card وpromo."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "kind": "exercise",
+          "title": "A price list",
+          "title_tr": "قائمة أسعار",
+          "data": {
+            "type": "html",
+            "file": "prices.html",
+            "steps": [
+              {
+                "text": "An <h1>: the name of a café.",
+                "tr": "عنوان ‎<h1>‎: اسم مقهى."
+              },
+              {
+                "text": "A <table> with border=\"1\".",
+                "tr": "جدول ‎<table>‎ بـ border=\"1\"."
+              },
+              {
+                "text": "First row: 3 <th>: Drink · Size · Price.",
+                "tr": "الصف الأول: 3 ‎<th>‎: Drink · Size · Price."
+              },
+              {
+                "text": "Then 5 rows of drinks with <td>.",
+                "tr": "ثم 5 صفوف مشروبات بـ ‎<td>‎."
+              }
+            ],
+            "starter": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <title>Café prices</title>\n</head>\n<body>\n\n</body>\n</html>\n",
+            "checks": [
+              {
+                "type": "text",
+                "label": "An <h1> with the name of the café",
+                "selector": "h1",
+                "pattern": "\\S"
+              },
+              {
+                "type": "exists",
+                "label": "A <table> with border=\"1\"",
+                "selector": "table[border=\"1\"]"
+              },
+              {
+                "type": "contains",
+                "label": "A row with 3 <th>",
+                "selector": "tr",
+                "child": "th",
+                "min": 3
+              },
+              {
+                "type": "text",
+                "label": "A <th> Drink",
+                "selector": "th",
+                "pattern": "drink"
+              },
+              {
+                "type": "text",
+                "label": "A <th> Size",
+                "selector": "th",
+                "pattern": "size"
+              },
+              {
+                "type": "text",
+                "label": "A <th> Price",
+                "selector": "th",
+                "pattern": "price"
+              },
+              {
+                "type": "exists",
+                "label": "At least 5 rows with <td>",
+                "selector": "table tr:has(td)",
+                "min": 5
+              }
+            ]
+          }
+        },
+        {
+          "kind": "exercise",
+          "title": "The weekly timetable",
+          "title_tr": "جدول الأسبوع",
+          "data": {
+            "type": "html",
+            "file": "timetable.html",
+            "steps": [
+              {
+                "text": "A <table> with border=\"1\" and a <caption>: My week.",
+                "tr": "جدول بـ border=\"1\" و‎<caption>‎: My week."
+              },
+              {
+                "text": "<thead> with the days (Hour · Sunday · Monday · Tuesday), <tbody> with the hours (9h, 10h, 11h).",
+                "tr": "‎<thead>‎ فيه الأيام، و‎<tbody>‎ فيه الساعات (9h، 10h، 11h)."
+              },
+              {
+                "text": "A course of 2 hours uses rowspan (HTML on Sunday: 1 cell on 2 rows).",
+                "tr": "درس من ساعتين يستعمل rowspan (HTML يوم الأحد: خلية على صفين)."
+              },
+              {
+                "text": "Lunch uses colspan (1 cell on 3 columns).",
+                "tr": "الغداء يستعمل colspan (خلية على 3 أعمدة)."
+              }
+            ],
+            "starter": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <title>My week</title>\n</head>\n<body>\n\n</body>\n</html>\n",
+            "checks": [
+              {
+                "type": "text",
+                "label": "A <caption>: My week",
+                "selector": "table caption",
+                "pattern": "my week"
+              },
+              {
+                "type": "exists",
+                "label": "A <thead> with <th> cells",
+                "selector": "table thead th"
+              },
+              {
+                "type": "exists",
+                "label": "A <tbody> with at least 3 rows",
+                "selector": "table tbody tr",
+                "min": 3
+              },
+              {
+                "type": "exists",
+                "label": "One cell with rowspan=\"2\"",
+                "selector": "td[rowspan=\"2\"], th[rowspan=\"2\"]"
+              },
+              {
+                "type": "source",
+                "label": "One cell with colspan (on 2 or more columns)",
+                "pattern": "<t[dh][^>]*colspan=\"?([2-9]|\\d\\d)"
+              },
+              {
+                "type": "builtin",
+                "label": "The row after the rowspan has one cell less",
+                "name": "rowspan-next-row"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "exercise",
+          "title": "A sign-up form",
+          "title_tr": "نموذج تسجيل",
+          "data": {
+            "type": "html",
+            "file": "signup.html",
+            "steps": [
+              {
+                "text": "An <h1>: Create your account.",
+                "tr": "عنوان ‎<h1>‎: Create your account."
+              },
+              {
+                "text": "A <form> with 6 questions: full name, email, password, phone, date of birth, profile photo.",
+                "tr": "نموذج ‎<form>‎ بـ 6 أسئلة: الاسم الكامل، البريد، كلمة السر، الهاتف، تاريخ الميلاد، صورة الملف."
+              },
+              {
+                "text": "Each one: a <label> + an <input> of the right type. for = id.",
+                "tr": "لكل سؤال: ‎<label>‎ + ‎<input>‎ من النوع المناسب. for = id."
+              },
+              {
+                "text": "A placeholder on the text boxes (name, email, phone), a <br> after each input, and a button Sign up.",
+                "tr": "placeholder في مربعات النص (الاسم، البريد، الهاتف)، و‎<br>‎ بعد كل حقل، وزر Sign up."
+              }
+            ],
+            "starter": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <title>Sign up</title>\n</head>\n<body>\n\n</body>\n</html>\n",
+            "checks": [
+              {
+                "type": "text",
+                "label": "An <h1>: Create your account",
+                "selector": "h1",
+                "pattern": "create your account"
+              },
+              {
+                "type": "exists",
+                "label": "A <form>",
+                "selector": "form"
+              },
+              {
+                "type": "exists",
+                "label": "Full name: type=\"text\"",
+                "selector": "form input[type=\"text\"]"
+              },
+              {
+                "type": "exists",
+                "label": "Email: type=\"email\"",
+                "selector": "form input[type=\"email\"]"
+              },
+              {
+                "type": "exists",
+                "label": "Password: type=\"password\"",
+                "selector": "form input[type=\"password\"]"
+              },
+              {
+                "type": "exists",
+                "label": "Phone: type=\"tel\"",
+                "selector": "form input[type=\"tel\"]"
+              },
+              {
+                "type": "exists",
+                "label": "Date of birth: type=\"date\"",
+                "selector": "form input[type=\"date\"]"
+              },
+              {
+                "type": "exists",
+                "label": "Profile photo: type=\"file\"",
+                "selector": "form input[type=\"file\"]"
+              },
+              {
+                "type": "builtin",
+                "label": "Every input has a <label for> = its id",
+                "name": "labels-linked"
+              },
+              {
+                "type": "exists",
+                "label": "Name, email and phone have a placeholder",
+                "selector": "input[type=\"text\"][placeholder]:not([placeholder=\"\"]), input[type=\"email\"][placeholder]:not([placeholder=\"\"]), input[type=\"tel\"][placeholder]:not([placeholder=\"\"])",
+                "min": 3
+              },
+              {
+                "type": "text",
+                "label": "A button: Sign up",
+                "selector": "form button, form input[type=submit]",
+                "pattern": "sign\\s*up"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "exercise",
+          "title": "Order a pizza",
+          "title_tr": "اطلب بيتزا",
+          "data": {
+            "type": "html",
+            "file": "pizza.html",
+            "steps": [
+              {
+                "text": "A <form>. Size: 3 radio buttons (Small · Medium · Big), Medium chosen by default.",
+                "tr": "نموذج ‎<form>‎. المقاس: 3 أزرار radio، و Medium مختار افتراضيًا."
+              },
+              {
+                "text": "Toppings: 5 checkboxes.",
+                "tr": "الإضافات: 5 خانات checkbox."
+              },
+              {
+                "text": "Wilaya: a <select> with 5 cities.",
+                "tr": "الولاية: ‎<select>‎ بـ 5 مدن."
+              },
+              {
+                "text": "Quantity: a number from 1 to 10.",
+                "tr": "الكمية: رقم من 1 إلى 10."
+              },
+              {
+                "text": "Note for the cook: a <textarea>, then a button Order.",
+                "tr": "ملاحظة للطباخ: ‎<textarea>‎، ثم زر Order."
+              }
+            ],
+            "starter": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <title>Pizza Rhumel</title>\n</head>\n<body>\n\n</body>\n</html>\n",
+            "checks": [
+              {
+                "type": "exists",
+                "label": "A <form>",
+                "selector": "form"
+              },
+              {
+                "type": "exists",
+                "label": "3 radio buttons",
+                "selector": "input[type=\"radio\"]",
+                "min": 3
+              },
+              {
+                "type": "same_attr",
+                "label": "The radio buttons have the same name",
+                "selector": "input[type=\"radio\"]",
+                "attr": "name",
+                "min": 3
+              },
+              {
+                "type": "builtin",
+                "label": "Medium is checked by default",
+                "name": "checked-radio-label",
+                "arg": "medium"
+              },
+              {
+                "type": "exists",
+                "label": "5 checkboxes for the toppings",
+                "selector": "input[type=\"checkbox\"]",
+                "min": 5
+              },
+              {
+                "type": "contains",
+                "label": "A <select> with 5 <option>",
+                "selector": "select",
+                "child": "option",
+                "min": 5
+              },
+              {
+                "type": "exists",
+                "label": "Quantity: type=\"number\" min=\"1\" max=\"10\"",
+                "selector": "input[type=\"number\"][min=\"1\"][max=\"10\"]"
+              },
+              {
+                "type": "exists",
+                "label": "A <textarea>",
+                "selector": "textarea"
+              },
+              {
+                "type": "text",
+                "label": "A button: Order",
+                "selector": "form button, form input[type=submit]",
+                "pattern": "order"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "exercise",
+          "title": "A job application form (rules)",
+          "title_tr": "نموذج طلب عمل (القواعد)",
+          "data": {
+            "type": "html",
+            "file": "apply.html",
+            "steps": [
+              {
+                "text": "An <h1>: Apply for a job. Name and email: required.",
+                "tr": "عنوان ‎<h1>‎: Apply for a job. الاسم والبريد: required."
+              },
+              {
+                "text": "Age: a number, min 18, max 60. Position: a <select> with 4 jobs.",
+                "tr": "العمر: رقم، min 18 وmax 60. المنصب: ‎<select>‎ بـ 4 وظائف."
+              },
+              {
+                "text": "Experience: radio buttons None · 1–3 years · 3+ years. Languages: checkboxes Arabic · French · English.",
+                "tr": "الخبرة: أزرار radio. اللغات: خانات checkbox: Arabic · French · English."
+              },
+              {
+                "text": "CV: a file input, required. A <textarea> \"Why you?\": at least 50 letters.",
+                "tr": "السيرة الذاتية: حقل file إجباري. ‎<textarea>‎ \"Why you?\": 50 حرفًا على الأقل."
+              },
+              {
+                "text": "Test it in the preview: empty name, age 15, no CV… the browser must refuse.",
+                "tr": "جرّبه في المعاينة: اسم فارغ، عمر 15، بدون سيرة… يجب أن يرفض المتصفح."
+              }
+            ],
+            "starter": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <title>Apply</title>\n</head>\n<body>\n\n</body>\n</html>\n",
+            "checks": [
+              {
+                "type": "text",
+                "label": "An <h1>: Apply for a job",
+                "selector": "h1",
+                "pattern": "apply"
+              },
+              {
+                "type": "exists",
+                "label": "Name: required",
+                "selector": "input[type=\"text\"][required]"
+              },
+              {
+                "type": "exists",
+                "label": "Email: type=\"email\" and required",
+                "selector": "input[type=\"email\"][required]"
+              },
+              {
+                "type": "exists",
+                "label": "Age: type=\"number\" min=\"18\" max=\"60\"",
+                "selector": "input[type=\"number\"][min=\"18\"][max=\"60\"]"
+              },
+              {
+                "type": "contains",
+                "label": "Position: a <select> with 4 <option>",
+                "selector": "select",
+                "child": "option",
+                "min": 4
+              },
+              {
+                "type": "same_attr",
+                "label": "Experience: 3 radio buttons with the same name",
+                "selector": "input[type=\"radio\"]",
+                "attr": "name",
+                "min": 3
+              },
+              {
+                "type": "exists",
+                "label": "Languages: 3 checkboxes",
+                "selector": "input[type=\"checkbox\"]",
+                "min": 3
+              },
+              {
+                "type": "exists",
+                "label": "CV: type=\"file\" and required",
+                "selector": "input[type=\"file\"][required]"
+              },
+              {
+                "type": "source",
+                "label": "A <textarea> with minlength=\"50\"",
+                "pattern": "<textarea[^>]*minlength=\"?([5-9]\\d|\\d{3,})"
+              },
+              {
+                "type": "exists",
+                "label": "A submit button",
+                "selector": "form button, form input[type=submit]"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "exercise",
+          "title": "A tourism page: Visit Constantine",
+          "title_tr": "صفحة سياحية: زوروا قسنطينة",
+          "data": {
+            "type": "html",
+            "file": "visit.html",
+            "steps": [
+              {
+                "text": "An <h1>: Visit Constantine (or your city).",
+                "tr": "عنوان ‎<h1>‎: Visit Constantine (أو مدينتك)."
+              },
+              {
+                "text": "A YouTube video about the city with an <iframe> (Share → Embed).",
+                "tr": "فيديو YouTube عن المدينة بـ ‎<iframe>‎ (Share ← Embed)."
+              },
+              {
+                "text": "A table of 4 places to visit: Place · Type · Price.",
+                "tr": "جدول من 4 أماكن للزيارة: Place · Type · Price."
+              },
+              {
+                "text": "A Google Map of one place with an <iframe> (Share → Embed a map).",
+                "tr": "خريطة Google لمكان واحد بـ ‎<iframe>‎ (Share ← Embed a map)."
+              },
+              {
+                "text": "An <audio> with controls. At the end, a small form: email + button Subscribe.",
+                "tr": "‎<audio>‎ مع controls. في النهاية، نموذج صغير: بريد + زر Subscribe."
+              }
+            ],
+            "starter": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <title>Visit Constantine</title>\n</head>\n<body>\n\n</body>\n</html>\n",
+            "checks": [
+              {
+                "type": "text",
+                "label": "An <h1>",
+                "selector": "h1",
+                "pattern": "\\S"
+              },
+              {
+                "type": "source",
+                "label": "A YouTube <iframe> (src with youtube.com/embed)",
+                "pattern": "<iframe[^>]*src=\"[^\"]*youtube(-nocookie)?\\.com/embed/"
+              },
+              {
+                "type": "text",
+                "label": "A <th> Place",
+                "selector": "table th",
+                "pattern": "place"
+              },
+              {
+                "type": "text",
+                "label": "A <th> Type",
+                "selector": "table th",
+                "pattern": "type"
+              },
+              {
+                "type": "text",
+                "label": "A <th> Price",
+                "selector": "table th",
+                "pattern": "price"
+              },
+              {
+                "type": "exists",
+                "label": "4 places in the table (4 rows with <td>)",
+                "selector": "table tr:has(td)",
+                "min": 4
+              },
+              {
+                "type": "source",
+                "label": "A Google Maps <iframe>",
+                "pattern": "<iframe[^>]*src=\"[^\"]*google\\.[a-z.]+/maps"
+              },
+              {
+                "type": "exists",
+                "label": "An <audio> with controls",
+                "selector": "audio[controls]"
+              },
+              {
+                "type": "exists",
+                "label": "A form with an email field",
+                "selector": "form input[type=\"email\"]"
+              },
+              {
+                "type": "text",
+                "label": "A button: Subscribe",
+                "selector": "form button, form input[type=submit]",
+                "pattern": "subscribe"
+              }
+            ]
+          }
+        },
+        {
+          "kind": "exercise",
+          "title": "A menu ready for CSS",
+          "title_tr": "قائمة جاهزة لـ CSS",
+          "data": {
+            "type": "html",
+            "file": "menu.html",
+            "steps": [
+              {
+                "text": "In the head: viewport, description and a tab icon logo.png.",
+                "tr": "في الـ head: viewport وdescription وأيقونة التبويب logo.png."
+              },
+              {
+                "text": "A <div> with id=\"menu\". Inside: 6 <div class=\"card\">, each with an image, an <h2> and a price.",
+                "tr": "‎<div>‎ بـ id=\"menu\". بداخله: 6 ‎<div class=\"card\">‎، كل واحد فيه صورة و‎<h2>‎ وسعر."
+              },
+              {
+                "text": "Each price inside <span class=\"price\">, written with &nbsp;: 250&nbsp;DA. 2 cards also have the class promo.",
+                "tr": "كل سعر داخل ‎<span class=\"price\">‎ ومكتوب بـ ‎&nbsp;‎: ‎250&nbsp;DA‎. بطاقتان لهما أيضًا الصنف promo."
+              },
+              {
+                "text": "At the top: links that jump to #drinks and #cakes (so two elements need id=\"drinks\" and id=\"cakes\").",
+                "tr": "في الأعلى: روابط تقفز إلى ‎#drinks‎ و‎#cakes‎ (عنصران يحملان id=\"drinks\" وid=\"cakes\")."
+              },
+              {
+                "text": "Footer: &copy; 2026 Café Djisr &amp; Co",
+                "tr": "التذييل: ‎&copy; 2026 Café Djisr &amp; Co‎"
+              }
+            ],
+            "starter": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <title>Café Djisr · Menu</title>\n</head>\n<body>\n\n</body>\n</html>\n",
+            "checks": [
+              {
+                "type": "source",
+                "label": "viewport meta in the head",
+                "pattern": "<head[\\s>].*<meta[^>]*name\\s*=\\s*[\"']viewport[\"'].*</head>"
+              },
+              {
+                "type": "source",
+                "label": "description meta in the head",
+                "pattern": "<head[\\s>].*<meta[^>]*name\\s*=\\s*[\"']description[\"'][^>]*content\\s*=\\s*[\"'][^\"']+[\"'].*</head>"
+              },
+              {
+                "type": "exists",
+                "label": "A tab icon: <link rel=\"icon\" href=\"logo.png\">",
+                "selector": "link[rel=\"icon\"][href*=\"logo.png\"]"
+              },
+              {
+                "type": "exists",
+                "label": "A <div id=\"menu\">",
+                "selector": "div#menu"
+              },
+              {
+                "type": "exists",
+                "label": "6 <div class=\"card\"> inside #menu",
+                "selector": "#menu div.card",
+                "min": 6
+              },
+              {
+                "type": "every",
+                "label": "Each card has an image",
+                "selector": "#menu div.card",
+                "child": "img",
+                "min": 6
+              },
+              {
+                "type": "every",
+                "label": "Each card has an <h2>",
+                "selector": "#menu div.card",
+                "child": "h2",
+                "min": 6
+              },
+              {
+                "type": "every",
+                "label": "Each card has a <span class=\"price\">",
+                "selector": "#menu div.card",
+                "child": "span.price",
+                "min": 6
+              },
+              {
+                "type": "exists",
+                "label": "2 cards also have the class promo",
+                "selector": "div.card.promo",
+                "min": 2
+              },
+              {
+                "type": "source",
+                "label": "The prices use &nbsp;",
+                "pattern": "<span[^>]*class\\s*=\\s*[\"'][^\"']*price[^\"']*[\"'][^>]*>[^<]*&nbsp;[^<]*</span>"
+              },
+              {
+                "type": "exists",
+                "label": "Links to #drinks and #cakes",
+                "selector": "a[href=\"#drinks\"], a[href=\"#cakes\"]",
+                "min": 2
+              },
+              {
+                "type": "exists",
+                "label": "Elements with id=\"drinks\" and id=\"cakes\"",
+                "selector": "#drinks, #cakes",
+                "min": 2
+              },
+              {
+                "type": "source",
+                "label": "Footer written with &copy;",
+                "pattern": "<footer[^>]*>((?!</footer>).)*&copy;"
+              },
+              {
+                "type": "source",
+                "label": "Footer written with &amp;",
+                "pattern": "<footer[^>]*>((?!</footer>).)*&amp;"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
