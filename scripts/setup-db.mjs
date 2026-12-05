@@ -1,5 +1,6 @@
-// Creates the tables, then adds the courses in db/seed/ (only if a course with that title doesn't exist yet).
-// Usage: npm run db:setup   (reads DATABASE_URL from .env.local)
+// Creates the tables, then adds the courses in db/seed/ that were never imported before.
+// Safe to run many times: it runs on every Vercel deploy (npm run vercel-build).
+// Usage on your computer: npm run db:setup   (reads DATABASE_URL from .env.local)
 import { readFileSync, readdirSync } from "node:fs";
 import { randomInt } from "node:crypto";
 import pg from "pg";
@@ -20,8 +21,14 @@ const CODE_CHARS = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
 const seedDir = new URL("../db/seed/", import.meta.url);
 for (const name of readdirSync(seedDir).filter((f) => f.endsWith(".json"))) {
   const course = JSON.parse(readFileSync(new URL(name, seedDir), "utf8"));
+  const done = await client.query("SELECT 1 FROM seeds WHERE file = $1", [name]);
+  if (done.rowCount) {
+    console.log(`• ${course.title}: imported before, skipped`);
+    continue;
+  }
   const exists = await client.query("SELECT 1 FROM courses WHERE title = $1", [course.title]);
   if (exists.rowCount) {
+    await client.query("INSERT INTO seeds (file) VALUES ($1) ON CONFLICT DO NOTHING", [name]);
     console.log(`• ${course.title}: already there, skipped`);
     continue;
   }
@@ -46,6 +53,7 @@ for (const name of readdirSync(seedDir).filter((f) => f.endsWith(".json"))) {
       );
     }
   }
+  await client.query("INSERT INTO seeds (file) VALUES ($1) ON CONFLICT DO NOTHING", [name]);
   console.log(`✓ ${course.title}: added (join code ${code})`);
 }
 

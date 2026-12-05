@@ -93,3 +93,9 @@ CREATE TABLE IF NOT EXISTS submissions (
 );
 CREATE INDEX IF NOT EXISTS submissions_activity_idx ON submissions(activity_id);
 CREATE INDEX IF NOT EXISTS submissions_status_idx ON submissions(status);
+
+-- Seed files already imported (so a deploy never adds a course twice, even if it was renamed or deleted)
+CREATE TABLE IF NOT EXISTS seeds (
+  file TEXT PRIMARY KEY,
+  imported_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);

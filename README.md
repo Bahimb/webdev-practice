@@ -67,6 +67,10 @@ You land in the Studio.
    Or: in the Vercel project → **Storage** → connect your Neon database, it adds `DATABASE_URL`.
 4. Deploy. If you change an environment variable later, redeploy.
 
+On Vercel, every deploy runs the database setup first (`npm run vercel-build`), so the tables
+and the Web Development course are created by themselves. A seed course is imported only once:
+renaming or deleting it later never brings it back.
+
 ## 4. First day with a class
 
 1. Studio → your course → **Show to class**. Put it on the projector.
